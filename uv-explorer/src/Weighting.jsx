@@ -47,10 +47,9 @@ export default function Weighting({ saved }) {
   const stats = useMemo(() => obs.map((o) => ({ size: o.fit.fwhm * PIX * 60, noise: o.rms / obs[LAST].rms, sidelobe: o.sidelobe })), [obs])
   const cleaned = useRef([]), wanted = useRef(0)
   const [done, setDone] = useState(0)
-  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   const [t, setT] = useState(saved.t ?? 0)
   const [manual, setManual] = useState(saved.manual == null ? null : Math.min(saved.manual, LAST)) // slider stop once the viewer takes over
-  const [playing, setPlaying] = useState(saved.playing ?? !still)
+  const [playing, setPlaying] = useState(saved.playing ?? false) // starts paused
   const [view, setView] = useState(saved.view ?? 'clean')
   const sky = useRef(), uv = useRef(), beam = useRef(), image = useRef()
 

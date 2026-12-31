@@ -11994,10 +11994,9 @@ function Weighting({ saved }) {
 	})), [obs]);
 	const cleaned = import_react.useRef([]), wanted = import_react.useRef(0);
 	const [done, setDone] = import_react.useState(0);
-	const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 	const [t, setT] = import_react.useState(saved.t ?? 0);
 	const [manual, setManual] = import_react.useState(saved.manual == null ? null : Math.min(saved.manual, LAST));
-	const [playing, setPlaying] = import_react.useState(saved.playing ?? !still);
+	const [playing, setPlaying] = import_react.useState(saved.playing ?? false);
 	const [view, setView] = import_react.useState(saved.view ?? "clean");
 	const sky = import_react.useRef(), uv = import_react.useRef(), beam = import_react.useRef(), image = import_react.useRef();
 	const index = manual ?? stopAt(t);
