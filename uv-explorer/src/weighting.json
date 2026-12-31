@@ -1,0 +1,27 @@
+{
+  "sky": {
+    "paDeg": 35, "inclDeg": 50, "scalePx": 21, "discPeak": 0.12,
+    "armContrast": 0.75, "armPitchDeg": 20, "bulgePeak": 0.19, "bulgeSigmaPx": 6,
+    "pointSigmaPx": 0.8,
+    "points": [[-78, -62, 3], [-73, -62, 3], [62, -84, 2.5], [88, 30, 2.5], [-92, 48, 2], [30, 92, 2.5], [-34, 84, 2], [24, -26, 3], [-20, 34, 3], [-20, -92, 0.35], [96, 84, 0.35]]
+  },
+  "faint": [[-20, -92], [96, 84]],
+  "noise": { "sigma": 120, "seed": 7 },
+  "robust": { "min": -1, "max": 2, "step": 0.5 },
+  "clean": { "gain": 0.1, "thresholdSigma": 3, "maxIter": 6000 },
+  "beamFit": { "level": 0.5, "halfPx": 12 },
+  "display": { "skyMax": 3, "imageMax": 10, "weightDecades": 3.5 },
+  "timeline": [
+    { "t": 0, "stop": 0 }, { "t": 3.5, "stop": 0 },
+    { "t": 7.5, "stop": 4 }, { "t": 10.5, "stop": 4 },
+    { "t": 14.5, "stop": 8 }, { "t": 18, "stop": 8 },
+    { "t": 21, "stop": 0 }
+  ],
+  "captions": {
+    "natural": ["Natural weighting: lowest noise", "Every visibility counts equally, so the crowded short baselines dominate. Faint emission stands out, but the beam is wide and the close pair blends."],
+    "nearUniform": ["Robust weighting: close to uniform", "Low robust values flatten the weights almost completely. The beam is nearly as sharp as uniform, and the noise nearly as high."],
+    "nearNatural": ["Robust weighting: close to natural", "High robust values barely change the weights. The noise is nearly as low as natural, and the beam nearly as wide."],
+    "robust": ["Robust weighting: a compromise", "Crowded cells are turned down, but not all the way. The beam is narrower than with natural weighting, and the noise lower than with uniform."],
+    "uniform": ["Uniform weighting: sharpest beam", "Every sampled cell counts equally. The close pair splits, but noise is highest and faint emission sinks into it."]
+  }
+}

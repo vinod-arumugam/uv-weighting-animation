@@ -1,0 +1,31 @@
+{
+  "n": 256,
+  "fovDeg": 1.0,
+  "sky": {
+    "paDeg": 35, "inclDeg": 50, "scalePx": 21, "discPeak": 0.5,
+    "armContrast": 0.75, "armPitchDeg": 20, "bulgePeak": 0.8, "bulgeSigmaPx": 6,
+    "pointSigmaPx": 0.8,
+    "points": [[-78, -62, 3], [-73, -62, 3], [62, -84, 2.5], [88, 30, 2.5], [-92, 48, 2], [30, 92, 2.5], [-34, 84, 2], [24, -26, 3], [-20, 34, 3]]
+  },
+  "array": { "arms": 3, "perArm": 8, "rMinLambda": 42, "rMaxLambda": 3050, "twistDeg": 23, "latDeg": 50, "decDeg": 60, "hours": 12, "steps": 900 },
+  "limits": { "shortMax": 1500, "longMin": 450, "longMax": 5500 },
+  "gamma": 0.5,
+  "beamZoomPx": 64,
+  "timeline": [
+    { "t": 0, "s": 0, "l": 0 }, { "t": 2.5, "s": 0, "l": 0 },
+    { "t": 8.5, "s": 1, "l": 0 }, { "t": 10.5, "s": 1, "l": 0 },
+    { "t": 12, "s": 0, "l": 0 }, { "t": 13, "s": 0, "l": 0 },
+    { "t": 19, "s": 0, "l": 1 }, { "t": 21, "s": 0, "l": 1 },
+    { "t": 22.5, "s": 0, "l": 0 }
+  ],
+  "captions": {
+    "full": ["All baselines", "Sharp sources and a visible disc. Total flux is still missing: no baseline has zero length."],
+    "short": ["Short baselines removed", "Extended emission fades. The compact sources stay sharp."],
+    "long": ["Long baselines removed", "Fine detail blurs and the close pair merges. The broad disc stays."],
+    "both": ["Short and long baselines removed", "Only structure between the two size limits survives."]
+  },
+  "colours": {
+    "negative": ["#1b1b1d", "#1d4f86", "#62a8e8", "#d3e9ff"],
+    "positive": ["#1b1b1d", "#8c321f", "#ee7a4a", "#fff0dc"]
+  }
+}
