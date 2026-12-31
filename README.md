@@ -2,7 +2,9 @@
 
 An interactive teaching page that shows how visibility weighting trades noise against resolution in a radio interferometer image.
 
-Double-click `weighting_interactive.html` to open it. It runs in the browser, works offline and needs nothing installed. `weighting_animation.gif` is a 21-second loop for slides.
+**[Open the animation](https://vinod-arumugam.github.io/uv-weighting-animation/weighting_interactive.html)**
+
+It runs in the browser with nothing to install. To use it offline, download `weighting_interactive.html` and double-click it. `weighting_animation.gif` is a 21-second loop for slides.
 
 ## What it shows
 
