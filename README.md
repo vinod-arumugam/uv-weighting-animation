@@ -1,6 +1,6 @@
 # Uniform, robust and natural weighting
 
-An interactive teaching page that shows how visibility weighting trades noise against resolution in a radio interferometer image.
+An interactive page that shows how visibility weighting trades noise against resolution in a radio interferometer image.
 
 **[Open the animation](https://vinod-arumugam.github.io/uv-weighting-animation/weighting_interactive.html)**
 
@@ -21,13 +21,6 @@ These numbers belong to this invented array. Other arrays will differ.
 - **Dirty image / Cleaned image** switches the last panel, to show what CLEAN removes.
 - The curve plots noise against beam width for every weighting. Click it to jump to a point.
 - Dashed rings mark two faint sources, detected at about 5σ with natural weighting but only 2σ with uniform.
-
-## A sequence for class
-
-1. Pause and select **Natural**. Switch between the dirty and cleaned images.
-2. Ask what happens to the beam if the crowded centre of the uv plane is turned down, then select **Uniform**.
-3. Compare the close pair and the ringed sources under each scheme.
-4. Drag the slider back and ask which robust value they would choose, and for what science.
 
 ## How it works
 
