@@ -23,7 +23,7 @@ circle { fill: none; stroke: var(--hot); stroke-width: .7; }
 .bar { grid-column: 1 / -1; font-size: 13px; color: var(--soft); }
 .bar i { display: block; height: 8px; }
 .bar p { margin: 2px 0 0; display: flex; justify-content: space-between; }
-.bar .unit { justify-content: center; text-align: center; }
+.bar .unit { display: block; text-align: left; }
 .caption { min-height: 108px; }
 h2 { font-size: 23px; line-height: 1.15; margin: 0 0 6px; }
 .caption p { margin: 0; color: var(--soft); }
