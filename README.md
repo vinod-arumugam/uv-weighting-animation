@@ -1,6 +1,6 @@
 # Uniform, robust and natural weighting
 
-## THIS IS A WORK-IN-PROGRESS AND NEEDS VERIFICATION
+*** THIS IS A WORK-IN-PROGRESS AND NEEDS VERIFICATION ***
 
 An interactive page that shows how visibility weighting trades noise against resolution in a radio interferometer image.
 
