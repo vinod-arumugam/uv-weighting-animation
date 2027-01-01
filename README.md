@@ -1,4 +1,4 @@
-# Uniform, robust and natural weighting
+# Uniform, robust and natural weighting (work-in-progress)
 
 *** THIS IS A WORK-IN-PROGRESS AND NEEDS VERIFICATION ***
 
